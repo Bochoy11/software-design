@@ -20,20 +20,167 @@
 			base.Dispose(disposing);
 		}
 
-		#region Windows Form Designer generated code
+        #region Windows Form Designer generated code
 
-		/// <summary>
-		///  Required method for Designer support - do not modify
-		///  the contents of this method with the code editor.
-		/// </summary>
-		private void InitializeComponent()
-		{
-			this.components = new System.ComponentModel.Container();
-			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(800, 450);
-			this.Text = "Form1";
-		}
+        /// <summary>
+        ///  Required method for Designer support - do not modify
+        ///  the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            txtInput = new TextBox();
+            button1 = new Button();
+            button2 = new Button();
+            textBox1 = new TextBox();
+            textBox2 = new TextBox();
+            textBox3 = new TextBox();
+            button3 = new Button();
+            button4 = new Button();
+            lblFibonacciResult = new Label();
+            lblFactorialResult = new Label();
+            lblSumResult = new Label();
+            label1 = new Label();
+            SuspendLayout();
+            // 
+            // txtInput
+            // 
+            txtInput.Location = new Point(61, 89);
+            txtInput.Name = "txtInput";
+            txtInput.Size = new Size(153, 23);
+            txtInput.TabIndex = 2;
+            txtInput.TextChanged += txtInput_TextChanged;
+            // 
+            // button1
+            // 
+            button1.Location = new Point(95, 118);
+            button1.Name = "button1";
+            button1.Size = new Size(75, 23);
+            button1.TabIndex = 4;
+            button1.Text = "Calculate";
+            button1.UseVisualStyleBackColor = true;
+            button1.Click += btnCalculateFactorial_Click;
+            // 
+            // button2
+            // 
+            button2.Location = new Point(628, 118);
+            button2.Name = "button2";
+            button2.Size = new Size(75, 23);
+            button2.TabIndex = 5;
+            button2.Text = "Calculate";
+            button2.UseVisualStyleBackColor = true;
+            button2.Click += btnCalculateSum_Click;
+            // 
+            // textBox1
+            // 
+            textBox1.Location = new Point(583, 89);
+            textBox1.Name = "textBox1";
+            textBox1.Size = new Size(162, 23);
+            textBox1.TabIndex = 6;
+            // 
+            // textBox2
+            // 
+            textBox2.Location = new Point(588, 229);
+            textBox2.Name = "textBox2";
+            textBox2.Size = new Size(157, 23);
+            textBox2.TabIndex = 11;
+            // 
+            // textBox3
+            // 
+            textBox3.Location = new Point(70, 229);
+            textBox3.Name = "textBox3";
+            textBox3.Size = new Size(144, 23);
+            textBox3.TabIndex = 12;
+            // 
+            // button3
+            // 
+            button3.Location = new Point(95, 258);
+            button3.Name = "button3";
+            button3.Size = new Size(75, 23);
+            button3.TabIndex = 13;
+            button3.Text = "button3";
+            button3.UseVisualStyleBackColor = true;
+            button3.Click += btnCalculateFibonacci_Click;
+            // 
+            // button4
+            // 
+            button4.Location = new Point(628, 258);
+            button4.Name = "button4";
+            button4.Size = new Size(75, 23);
+            button4.TabIndex = 14;
+            button4.Text = "button4";
+            button4.UseVisualStyleBackColor = true;
+            // 
+            // lblFibonacciResult
+            // 
+            lblFibonacciResult.AutoSize = true;
+            lblFibonacciResult.Location = new Point(70, 284);
+            lblFibonacciResult.Name = "lblFibonacciResult";
+            lblFibonacciResult.Size = new Size(38, 15);
+            lblFibonacciResult.TabIndex = 10;
+            lblFibonacciResult.Text = "label3";
+            // 
+            // lblFactorialResult
+            // 
+            lblFactorialResult.AutoSize = true;
+            lblFactorialResult.Location = new Point(65, 151);
+            lblFactorialResult.Name = "lblFactorialResult";
+            lblFactorialResult.Size = new Size(38, 15);
+            lblFactorialResult.TabIndex = 15;
+            lblFactorialResult.Text = "label1";
+            // 
+            // lblSumResult
+            // 
+            lblSumResult.AutoSize = true;
+            lblSumResult.Location = new Point(588, 151);
+            lblSumResult.Name = "lblSumResult";
+            lblSumResult.Size = new Size(38, 15);
+            lblSumResult.TabIndex = 16;
+            lblSumResult.Text = "label2";
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Location = new Point(588, 299);
+            label1.Name = "label1";
+            label1.Size = new Size(38, 15);
+            label1.TabIndex = 17;
+            label1.Text = "label1";
+            // 
+            // Form1
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(800, 450);
+            Controls.Add(label1);
+            Controls.Add(lblSumResult);
+            Controls.Add(lblFactorialResult);
+            Controls.Add(button4);
+            Controls.Add(button3);
+            Controls.Add(textBox3);
+            Controls.Add(textBox2);
+            Controls.Add(lblFibonacciResult);
+            Controls.Add(textBox1);
+            Controls.Add(button2);
+            Controls.Add(button1);
+            Controls.Add(txtInput);
+            Name = "Form1";
+            Text = "Form1";
+            ResumeLayout(false);
+            PerformLayout();
+        }
 
-		#endregion
-	}
+        #endregion
+        private TextBox txtInput;
+        private Button button1;
+        private Button button2;
+        private TextBox textBox1;
+        private TextBox textBox2;
+        private TextBox textBox3;
+        private Button button3;
+        private Button button4;
+        private Label lblFibonacciResult;
+        private Label lblFactorialResult;
+        private Label lblSumResult;
+        private Label label1;
+    }
 }
