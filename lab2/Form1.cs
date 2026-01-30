@@ -34,6 +34,37 @@ namespace lab2
         {
 
         }
+        public int RecursiveFibonacci(int n)
+        {
+            if (n == 0) return 0;
+            if (n == 1) return 1;
+            return RecursiveFibonacci(n - 1) + RecursiveFibonacci(n - 2);
+        }
+
+        private void btnCalculateFibonacci_Click(object sender, EventArgs e)
+        {
+            int number = int.Parse(txtFibInput.Text);
+            int result = RecursiveFibonacci(number);
+            lblFibResult.Text = $"Fibonacci: {result}";
+        }
+        public double RecursivePower(double x, int n)
+        {
+            if (n == 0) return 1;
+            return x * RecursivePower(x, n - 1);
+        }
+
+        private void btnCalculatePower_Click(object sender, EventArgs e)
+        {
+            double baseNum = double.Parse(txtBase.Text);
+            int exponent = int.Parse(txtExponent.Text);
+            double result = RecursivePower(baseNum, exponent);
+            lblPowerResult.Text = $"Power: {result}";
+        }
+
+        private void txtInput2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
     }
 }
 
